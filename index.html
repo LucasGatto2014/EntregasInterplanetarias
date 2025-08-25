@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entregas Interplanetárias</title>
+    <style>
+        body{
+            background:linear-gradient(to right,rgb(1, 215, 253),rgb(4, 42, 255),rgb(5, 0, 101));
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+        form{
+            background-color: rgb(94, 94, 171);
+            padding: 30px;
+            border-radius: 15px;
+            max-width: 400px;
+            margin: auto;
+        }
+        input{
+            margin: 10px;
+            padding: 10px;
+            border-radius: 5px;
+            border: none;
+            width: 80%;
+        }
+        input[type="submit"],input[type="button"]{
+            background-color: rgb(79, 255, 196);
+            color: rgb(71, 73, 75);
+            transition: 0.3s;
+            font-size: 15px;
+        }
+         input[type="submit"]:hover,
+         input[type="button"]:hover{
+            background-color: rgb(46, 137, 107);
+            font-size: 17px;
+            color: white;
+            cursor: pointer;
+
+        }
+        input[type="reset"]{
+            background-color: rgb(242, 52, 52);
+            color: rgb(71, 73, 75);
+            font-size: 15px;
+            transition: 0.3s;
+        }
+        input[type="reset"]:hover{
+            background-color: rgb(140, 29, 29);
+            color: rgb(255, 255, 255);
+            font-size: 17px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+   <h1>Entregas Interplanetárias 🪐</h1>
+   <p>Preencha o formulário a seguir para enviar encomendas para outros planetas.</p>
+   <form action="#" onsubmit="alert('Sua encomenda foi enviada com sucesso 📩.')">
+    <input type="text" name="planeta" placeholder="Digite o nome do planeta">
+    <input type="text" name="encomenda" placeholder="Digite o nome da encomenda">
+    <input type="submit" value="Enviar encomenda 📨">
+    <input type="button" value="Dicas Interplanetárias 🌌" onclick="dica()">
+    <input type="reset" value="Cancelar encomenda ❌">
+   </form>
+   <script>
+    function dica(){
+        const listaDicas=["OS marcianos gostam muito de raspadinha 🍧.","Não tente mandar picolés para Vênus. Não vai dar certo 😒.","Os uranianos amam caldo de galinha 🐔.","Os saturninos amam donuts 🍩.","Os jupiterianos gostam de peru assado 🦃."]
+        const aleatorio=Math.floor(Math.random()*listaDicas.length)
+        const dicaAleatoria=listaDicas[aleatorio]
+        alert(dicaAleatoria)
+    }
+   </script>
+</body>
+</html>
